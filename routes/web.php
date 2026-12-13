@@ -35,3 +35,7 @@ foreach (['lapangan', 'jadwal', 'booking', 'pembayaran', 'instruktur', 'alat'] a
     require __DIR__ . "/{$modul}.php";
 }
 });
+// Endpoint API untuk praktikum deployment
+Route::get('/api/bookings', function () {
+    return \App\Models\Booking::all();
+});
